@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rrona Mustafa - Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+  .slide-in { opacity:0; transform: translateY(30px); transition: all 0.7s ease-out; }
+  .slide-in.visible { opacity:1; transform: translateY(0); }
+
+  .project-card {
+    backdrop-filter: blur(8px);
+    background: rgba(255, 255, 255, 0.45);
+    transition: all 0.3s ease-in-out;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  .project-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+    background: rgba(255, 255, 255, 0.6);
+  }
+
+  .gradient-bg {
+    background: linear-gradient(to right, #f5ebe0, #fefae0, #fdf2e9);
+  }
+</style>
+</head>
+
+<body class="gradient-bg text-gray-900">
+
+<!-- Header -->
+<header class="p-16 text-center slide-in">
+  <h1 class="text-6xl font-extrabold mb-3 text-beige-900">Rrona Mustafa</h1>
+  <p class="text-2xl text-gray-700">Full-Stack Developer | Modern Web Applications</p>
+</header>
+
+<!-- Projects Section -->
+<section class="max-w-6xl mx-auto mt-12 px-4 slide-in">
+  <h2 class="text-5xl font-bold mb-12 text-center text-beige-900">Projects</h2>
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10" id="projects">
+
+    <!-- Medical Appointment App -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Medical Appointment App"
+         data-description="Book medical appointments with prepayment and email confirmation. Patients can select a category, choose a doctor, and manage appointments efficiently."
+         data-frontend="Vue.js, Tailwind CSS"
+         data-backend="PHP, Laravel"
+         data-link="https://github.com/Rronaa/DrugSearch">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">QuickMed</h3>
+      <p class="text-gray-700 text-lg">Manage appointments, prepayments, and confirmations with ease.</p>
+    </div>
+
+    <!-- Job Application -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Job Application"
+         data-description="Manage job applications with CRUD for applicants, work experience, and qualifications."
+         data-frontend="Tailwind CSS, JavaScript"
+         data-backend="PHP (OOP, MVC)"
+         data-link="#">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">Job Application</h3>
+      <p class="text-gray-700 text-lg">Simple CRUD system for managing job applications.</p>
+    </div>
+
+    <!-- Beauty Book -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Beauty Book"
+         data-description="Book beauty services with CRUD for appointments, services, and providers."
+         data-frontend="Bootstrap, JavaScript"
+         data-backend="PHP (OOP)"
+         data-link="#">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">Beauty Book</h3>
+      <p class="text-gray-700 text-lg">Beauty & wellness appointment management app.</p>
+    </div>
+
+    <!-- Drug Search -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Drug Search"
+         data-description="Search for drugs by NDC codes in the database and OpenFDA API."
+         data-frontend="Tailwind CSS, JavaScript"
+         data-backend="Laravel, Livewire, API Integration"
+         data-link="#">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">Drug Search</h3>
+      <p class="text-gray-700 text-lg">Search for pharmaceutical products easily.</p>
+    </div>
+
+    <!-- User Management App -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="User Management App"
+         data-description="A React app to view, search, add, edit, delete, and sort users."
+         data-frontend="React, Redux Toolkit, React Router, Vite, Custom CSS"
+         data-backend="JSONPlaceholder API"
+         data-link="https://github.com/Rronaa/User-Management">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">User Management App</h3>
+      <p class="text-gray-700 text-lg">Manage users efficiently with React & Redux Toolkit.</p>
+    </div>
+
+    <!-- Cinema Nest -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Cinema Nest"
+         data-description="Search for movies and view details like title, genre, and release date."
+         data-frontend="Tailwind CSS, JavaScript"
+         data-backend="PHP, Laravel"
+         data-link="#">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">Cinema Nest</h3>
+      <p class="text-gray-700 text-lg">Movie search and details application.</p>
+    </div>
+
+    <!-- Online Library -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Online Library"
+         data-description="Search for books and view detailed information such as title, author, genre, and description."
+         data-frontend="Tailwind CSS, JavaScript"
+         data-backend="PHP, Laravel"
+         data-link="#">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">Online Library</h3>
+      <p class="text-gray-700 text-lg">Book search and management system.</p>
+    </div>
+
+    <!-- Piano Course -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Piano Course"
+         data-description="Students can log in to access piano courses, enroll in lessons, and track progress."
+         data-frontend="HTML, CSS, JavaScript"
+         data-backend="Frontend only"
+         data-link="#">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">Piano Course</h3>
+      <p class="text-gray-700 text-lg">Online piano learning platform.</p>
+    </div>
+
+    <!-- Recipes -->
+    <div class="project-card p-8 rounded-2xl shadow-lg cursor-pointer"
+         data-title="Recipes"
+         data-description="Explore famous recipes from different cultures with ingredients and instructions."
+         data-frontend="Bootstrap, JavaScript"
+         data-backend="Frontend only"
+         data-link="#">
+      <h3 class="text-2xl font-bold mb-3 text-beige-900">Recipes</h3>
+      <p class="text-gray-700 text-lg">Discover international cuisine easily.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="modal" class="fixed inset-0 bg-black/60 flex items-center justify-center hidden z-50">
+    <div class="bg-[#f8f5f0] rounded-2xl p-10 max-w-lg w-full relative shadow-2xl border border-beige-300">
+      <button id="closeModal" class="absolute top-3 right-4 text-3xl text-gray-700 hover:text-gray-900">&times;</button>
+      <h3 id="modalTitle" class="text-3xl font-bold mb-4 text-beige-900"></h3>
+      <p id="modalDescription" class="mb-4 text-gray-800 text-lg"></p>
+      <p><strong>Frontend:</strong> <span id="modalFrontend" class="text-gray-800"></span></p>
+      <p><strong>Backend:</strong> <span id="modalBackend" class="text-gray-800"></span></p>
+      <a id="modalLink" href="#" target="_blank" class="inline-block mt-6 px-6 py-3 bg-[#d9c7b4] hover:bg-[#cbb59c] rounded-full shadow text-gray-900 font-semibold transition">Live Demo / GitHub</a>
+    </div>
+  </div>
+  
+
+<!-- About Me Section -->
+<section id="about" class="py-20 px-6 md:px-20 bg-gradient-to-r from-beige-50 via-beige-100 to-beige-200">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold mb-6 text-beige-900">About Me</h2>
+      <p class="text-lg text-gray-800 leading-relaxed">
+        Hi, I'm <span class="font-semibold text-beige-900">Rrona Mustafa</span>, a passionate 
+        <span class="font-semibold text-beige-900">Full-Stack Web Developer</span> from Gjilan.  
+        I love building clean, responsive, and user-friendly web applications using 
+        modern technologies like <span class="font-semibold text-beige-900">Laravel, Vue.js, React, Tailwind CSS,</span> and more.  
+      </p>
+      <p class="text-lg text-gray-800 leading-relaxed mt-6">
+        My main focus is on writing efficient code, designing intuitive user experiences, 
+        and continuously learning new technologies to improve my work.  
+        I enjoy bringing ideas to life — from concept to a fully functional product.
+      </p>
+    </div>
+  </section>
+  
+
+<!-- Contact -->
+<section class="py-20 px-8 text-center slide-in">
+  <h2 class="text-5xl font-bold mb-6 text-beige-900">Get in Touch</h2>
+  <p class="text-lg text-gray-700 mb-4">Feel free to reach out for collaborations or freelance work.</p>
+  <p class="text-gray-700 text-lg mb-2">📧 mustafarrona@gmail.com</p>
+  <div class="space-x-6 mt-4">
+    <a href="https://www.linkedin.com/in/rrona-mustafa/" class="text-blue-700 hover:underline text-lg font-semibold">LinkedIn</a>
+    <a href="https://github.com/Rronaa" class="text-gray-900 hover:underline text-lg font-semibold">GitHub</a>
+  </div>
+</section>
+
+<script>
+  const modal = document.getElementById('modal');
+  const closeModal = document.getElementById('closeModal');
+  const modalTitle = document.getElementById('modalTitle');
+  const modalDescription = document.getElementById('modalDescription');
+  const modalFrontend = document.getElementById('modalFrontend');
+  const modalBackend = document.getElementById('modalBackend');
+  const modalLink = document.getElementById('modalLink');
+
+  document.querySelectorAll('.project-card').forEach(card => {
+    card.addEventListener('click', () => {
+      modalTitle.textContent = card.getAttribute('data-title');
+      modalDescription.textContent = card.getAttribute('data-description');
+      modalFrontend.textContent = card.getAttribute('data-frontend');
+      modalBackend.textContent = card.getAttribute('data-backend');
+      modalLink.href = card.getAttribute('data-link') || "#";
+      modal.classList.remove('hidden');
+    });
+  });
+
+  closeModal.addEventListener('click', () => modal.classList.add('hidden'));
+  modal.addEventListener('click', (e) => { if(e.target===modal) modal.classList.add('hidden'); });
+
+  const slideElements = document.querySelectorAll('.slide-in');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('visible'); });
+  }, {threshold:0.2});
+  slideElements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
